@@ -1,0 +1,49 @@
+.box {
+    height: 300px;
+    width: 100%;
+    background-color: red;
+    position: relative;;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;  /* items ko evenly vertically spread karega */
+    padding-left: 50%;              /* line jahan honi chahiye wahan se shuru */
+}
+
+.line {
+    position: absolute;
+    height: 100%;
+    width: 5px;
+    background-color: rgb(59, 74, 240);
+    left: 40%;
+    transform: translate(-50%, 0);
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    left: 60%;
+    transform: translate(-50%, 0);
+    position: relative;
+    margin-bottom: 20px;
+  /* absolute NAHI — normal flow mein rehne do */
+}
+
+.ball {
+    height: 20px;
+    left:59%;  
+    transform: translate(-50%, 0);
+    width: 20px;
+    background-color: white;
+    border-radius: 50%;
+          /* ball ka size kabhi chhota na ho */
+}
+
+.content {
+    margin-left: 5px;
+    color: white;
+}
+
+.content h1 {
+    font-size: 18px;
+    
+}

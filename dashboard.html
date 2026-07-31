@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+        <h2>MyBiz</h2>
+        
+        <p  id="email"></p>
+
+        <a href="#">🏠 Dashboard</a>
+        <a href="#">📅 Meetings</a>
+        <a href="#">⚙ Settings</a>
+        <a href="ScheduleMeeting.html">Schedule New Meeting</a>
+        <a href="index.html">Home</a>
+        <button onclick="logout()">Logout</button>
+
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+
+        <h1>Welcome </h1>
+        <h1 id="name"></h1>
+        <p>Manage your meetings easily</p>
+
+        <!-- MEETINGS SECTION -->
+        <div class="meetings">
+
+
+        <div class="meeting-box upcoming">
+        <h2>Upcoming-Meetings</h2>
+        <div class="upcoming-meetings" id="upcoming-meetings"></div>
+        </div>
+
+
+        <div class="meeting-box completed">
+        <h2>Completed-Meetings</h2>
+        <div class="completed-meetings" id="completed-meetings"></div>
+        </div>
+
+              
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>

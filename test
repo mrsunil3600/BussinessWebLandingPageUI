@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="testimonial-container" id="testimonial-container">
+
+    <h2>Testimonials</h2>
+    <p>Our values are the foundation of everything we do. They shape our culture, drive our decisions, and help us build meaningful relationships with 
+our clients, partners, and communities</p>
+
+
+    <div class="testimonial-grid">
+
+        <div class="testimonial-card">
+            <div class="testimonial-icon">
+                <img src="images/meeting.png" alt="Business Strategy">
+            </div>
+            <h3>Business Strategy</h3>
+            <p>Develop clear, actionable strategies that drive 
+growth, improve performance, and create a 
+competitive advantage in your industry</p>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="testimonial-icon">
+                <img src="images/optimization.png" alt="Process Optimization">
+            </div>
+            <h3>Process Optimization</h3>
+            <p>Enhance operational efficiency by streamlining 
+workflows, reducing costs, and implementing best 
+practices across your organization</p>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="testimonial-icon">
+                <img src="images/solutions.png" alt="Digital Solutions">
+            </div>
+            <h3>Digital Solutions</h3>
+            <p>Transform your business with modern 
+technologies, digital tools, and innovative solutions 
+that improve productivity & customer experiences</p>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="testimonial-icon">
+                <img src="images/research.png" alt="Market Research">
+            </div>
+            <h3>Market Research</h3>
+            <p>Gain valuable insights through data-driven 
+research, industry analysis, and customer 
+intelligence to support  informed decision - 
+making.</p>
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>
